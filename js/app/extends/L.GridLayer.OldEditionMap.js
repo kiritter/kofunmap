@@ -157,7 +157,6 @@ L.GridLayer.OldEditionMap = L.GridLayer.extend({
     _myDrawTargetArea: function(tileCanvas, targetAreaId, coords, myTileUrl, pixelInfo, fireEventCallback) {
         var self = this;
         var img = new Image();
-        img.crossOrigin = 'anonymous';
         img.addEventListener('load', function imgLoadHandler() {
             img.removeEventListener('load', imgLoadHandler);
 

@@ -69,7 +69,7 @@
     </div>
     <div class="js-permanent-cache-oldedition-btn-area">
         <input type="button" class="permanent-cache-btn js-permanent-cache-oldedition-btn" value="xxx">
-        <div class="permanent-cache-btn-note">（切替後、画面を自動で再表示します）</div>
+        <div class="permanent-cache-btn-note">（2026/12: 保存できなくなったため、機能廃止）</div>
     </div>
     <div class="js-permanent-cache-full-btn-area">
         <input type="button" class="permanent-cache-btn js-permanent-cache-full-btn" value="xxx">

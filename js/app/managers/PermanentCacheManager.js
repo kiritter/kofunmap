@@ -121,11 +121,7 @@
 
             var self = this;
 
-            btnOldEdtionEl.addEventListener('click', function() {
-                btnOldEdtionEl.disabled = true;
-                var shouldActiveCacheType = 1;
-                self.confirmActive(btnOldEdtionEl, shouldActiveCacheType);
-            }, false);
+            btnOldEdtionEl.disabled = true;
 
             btnFullEl.addEventListener('click', function() {
                 btnFullEl.disabled = true;

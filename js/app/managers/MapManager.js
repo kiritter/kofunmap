@@ -105,7 +105,7 @@
         createLayerForOldEditionMap(layerConfig) {
             var layer;
             if (this.isCacheTypeOldEdition || this.isCacheTypeFull) {
-                layer = L.gridLayer.oldEditionMap.cache(layerConfig.options);
+                layer = L.gridLayer.oldEditionMap(layerConfig.options);
             }else{
                 layer = L.gridLayer.oldEditionMap(layerConfig.options);
             }
