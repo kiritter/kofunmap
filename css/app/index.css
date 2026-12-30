@@ -509,6 +509,10 @@ body {
   font-size: 14px;
   color: #00F;
 }
+.permanent-cache-status-note {
+  color: #000;
+  font-size: 11px;
+}
 .permanent-cache-each-wrap {
   margin-bottom: 30px;
 }

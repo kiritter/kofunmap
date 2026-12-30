@@ -62,7 +62,7 @@
             var html = `
 <div class="permanent-cache-title">永続的キャッシュ機能</div>
 <div class="permanent-cache-note">すぐに数百MB～数GBを費やす機能であるため、<br>「<span class="permanent-cache-note-link"><a href="html/readme_cache.html" target="_blank">機能の説明</a></span>」をご確認のうえ、ご利用ください。</div>
-<div class="permanent-cache-status-display">現在の設定値は <span class="permanent-cache-status-text">[<span class="js-permanent-cache-status">xxx</span>]</span> です。</div>
+<div class="permanent-cache-status-display">現在の設定値は <span class="permanent-cache-status-text">[<span class="js-permanent-cache-status">xxx</span>]</span> です。<br><span class="permanent-cache-status-note">（2026/12: 旧版地図はキャッシュ対象外 (保存できなくなったため)）</span></div>
 <div class="permanent-cache-each-wrap">
     <div class="permanent-cache-noapi-area js-permanent-cache-noapi-area">
         <div class="permanent-cache-btn-note-noapi">（※保存用APIが存在しない環境のため、キャッシュ機能利用不可）</div>
